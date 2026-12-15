@@ -1,4 +1,4 @@
 # first-project
 this is my first git repository.
-Auther - deepthi dongre
+Auther - deepthi_dongre
 
